@@ -1,0 +1,31 @@
+# Arquivo de ambiente com credenciais sensíveis
+.env
+
+# Arquivos de configuração local
+config.local.php
+
+# Logs
+*.log
+error_log
+
+# Cache
+cache/
+temp/
+tmp/
+
+# Uploads de usuários (opcional - dependendo da sua política)
+public/images/avatars/
+
+# Dependências (se usar Composer no futuro)
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
